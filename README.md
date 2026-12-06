@@ -238,8 +238,4 @@ En Windows, usa `py` en lugar de `python`.
 
 ---
 
-## Documentación y evidencias
 
-- 📄 Reporte final: [`docs/Reporte_Final_Equipo_9.pdf`](docs/Reporte_Final_Equipo_9.pdf)
-- 🎥 Video de evidencias: *(pegar aquí el enlace)*
-- 📊 Diagrama de Gantt (Jira): *(pegar aquí el enlace)*
